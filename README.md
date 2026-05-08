@@ -1,20 +1,20 @@
 <!--
-  Portfolio README for CodeThief831
+  Professional GitHub Portfolio README for CodeThief831 / Sai Thilak T
   GitHub README supports HTML + Markdown, but not custom JavaScript.
-  Replace placeholders like YOUR_BLOG_OR_PORTFOLIO when ready.
 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:0f172a,70:0ea5e9,100:22c55e&text=CodeThief831&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Ethical%20Hacker%20%7C%20Cybersecurity%20Learner%20%7C%20Pentesting%20Explorer&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:020617,35:0f172a,70:0ea5e9,100:22c55e&text=CodeThief831&fontColor=ffffff&fontSize=66&fontAlignY=35&desc=Sai%20Thilak%20T%20%7C%20Cybersecurity%20Learner%20%7C%20Ethical%20Hacking%20%7C%20Pentesting&descAlignY=56&animation=fadeIn" />
 
 <a href="https://github.com/CodeThief831">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=900&color=22C55E&center=true&vCenter=true&width=900&lines=Stay+one+step+ahead+of+cyber+threats+with+Rizz.;Recon+%E2%86%92+Enumeration+%E2%86%92+Exploitation+%E2%86%92+Reporting;Breaking+systems+ethically.+Building+security+professionally.;Cybersecurity+is+not+a+skill.+It+is+a+mindset." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=900&color=22C55E&center=true&vCenter=true&width=950&lines=Hi%2C+I+am+Sai+Thilak+T+%E2%80%94+aka+CodeThief831.;Stay+one+step+ahead+of+cyber+threats+with+Rizz.;Recon+%E2%86%92+Enumeration+%E2%86%92+Validation+%E2%86%92+Reporting;Breaking+systems+ethically.+Building+security+professionally.;Cybersecurity+is+not+a+skill.+It+is+a+mindset." alt="Typing SVG" />
 </a>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=CodeThief831&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/CodeThief831?label=Followers&style=for-the-badge&color=22c55e&labelColor=020617" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Name-Sai%20Thilak%20T-38bdf8?style=for-the-badge&labelColor=020617" alt="Sai Thilak T" />
   <img src="https://img.shields.io/badge/Focus-Cybersecurity%20%7C%20Pentesting-0ea5e9?style=for-the-badge&labelColor=020617" alt="Focus" />
 </p>
 
@@ -28,7 +28,7 @@
 
 ## 👋 About Me
 
-I am **CodeThief831**, a cybersecurity enthusiast focused on learning, building, testing, and documenting security like a professional.
+I am **Sai Thilak T**, known online as **CodeThief831** — a cybersecurity enthusiast focused on learning, building, testing, and documenting security like a professional.
 
 - 🌱 Currently learning **Ethical Hacking**, **Cyber Security**, **Google IT Support**, and **Machine Learning with Python**
 - 👯 Open to collaborate on **Cyber Security**, **Bug Bounty**, **Recon**, and **Pentesting**
@@ -44,6 +44,33 @@ I am **CodeThief831**, a cybersecurity enthusiast focused on learning, building,
 </td>
 </tr>
 </table>
+
+---
+
+<div align="center">
+
+## 🧬 Digital Identity
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h3>👤 Name</h3>
+<strong>Sai Thilak T</strong>
+</td>
+<td align="center" width="33%">
+<h3>🕶️ Handle</h3>
+<strong>CodeThief831</strong>
+</td>
+<td align="center" width="33%">
+<h3>🎯 Mission</h3>
+<strong>Learn. Secure. Report.</strong>
+</td>
+</tr>
+</table>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=700&color=38BDF8&center=true&vCenter=true&width=900&lines=Identity%3A+Sai+Thilak+T;Alias%3A+CodeThief831;Domain%3A+Cybersecurity+%7C+Ethical+Hacking+%7C+Pentesting;Goal%3A+Become+a+professional+security+researcher" alt="Digital Identity Animation" />
+
+</div>
 
 ---
 
@@ -125,6 +152,22 @@ flowchart LR
 | 📊 Risk Rating | Map technical issue to real-world impact | Severity + business risk |
 | 🛠️ Fix Guidance | Explain remediation clearly | Developer-ready fixes |
 | 📢 Disclosure | Keep communication professional | Responsible reporting |
+
+</div>
+
+---
+
+## 🧨 What Makes This Profile Different
+
+<div align="center">
+
+| 🔥 Element | 💡 Meaning |
+|---|---|
+| **CodeThief831** | A cybersecurity-focused identity built around curiosity, discipline, and ethical testing |
+| **Sai Thilak T** | The person behind the handle: learner, builder, reporter, and future security professional |
+| **Professional Reports** | Not just bugs — clear impact, evidence, severity, and remediation |
+| **Cyber + Python** | Combining security testing with automation and machine learning fundamentals |
+| **Mindset** | Think deeper than tools. Validate before claiming. Report with clarity. |
 
 </div>
 
@@ -223,6 +266,6 @@ Professional Reporting    ██████████████████
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:22c55e,50:0ea5e9,100:020617" />
 
-### ⚡ `CodeThief831` — Building security skills one exploit, one report, one lesson at a time.
+### ⚡ `CodeThief831` / `Sai Thilak T` — Building security skills one exploit, one report, one lesson at a time.
 
 </div>
