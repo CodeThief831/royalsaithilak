@@ -1,33 +1,228 @@
-<h1 align="center">Hi 👋, I'm CodeThief831</h1>
-<h3 align="center">Stay one step ahead of cyber threats with Rizz.</h3>
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW11d2w4OGJxZ3pmYjdudnBzY2N3cWFlZzRxYXg1MGtvczQ0eXZmOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RbDKaczqWovIugyJmW/giphy.gif">
+<!--
+  Portfolio README for CodeThief831
+  GitHub README supports HTML + Markdown, but not custom JavaScript.
+  Replace placeholders like YOUR_BLOG_OR_PORTFOLIO when ready.
+-->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=CodeThief831k&label=Profile%20views&color=0e75b6&style=flat" alt="CodeThief831" /> </p>
+<div align="center">
 
-- 🌱 I’m currently learning **Ethical Hacking, Cyber Security, Google IT Support, Machine Learning with Python**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:0f172a,70:0ea5e9,100:22c55e&text=CodeThief831&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Ethical%20Hacker%20%7C%20Cybersecurity%20Learner%20%7C%20Pentesting%20Explorer&descAlignY=58&animation=fadeIn" />
 
-- 👯 I’m looking to collaborate on **Cyber Security**
+<a href="https://github.com/CodeThief831">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=900&color=22C55E&center=true&vCenter=true&width=900&lines=Stay+one+step+ahead+of+cyber+threats+with+Rizz.;Recon+%E2%86%92+Enumeration+%E2%86%92+Exploitation+%E2%86%92+Reporting;Breaking+systems+ethically.+Building+security+professionally.;Cybersecurity+is+not+a+skill.+It+is+a+mindset." alt="Typing SVG" />
+</a>
 
-- 💬 Ask me about **Cyber Security, Ethical Hacking, Road Map to Get into Pentesting**
-
-- 📫 How to reach me **royalsaithilak.t@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sai-thilak-t-2130a4218" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sai-thilak-t-2130a4218" height="30" width="40" /></a>
-<a href="https://instagram.com/saithilak__royal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="saithilak__royal" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/royalsaithilak_t" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="royalsaithilak_t" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@royalsaithilak.t" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@royalsaithilak.t" height="30" width="40" /></a>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=CodeThief831&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/CodeThief831?label=Followers&style=for-the-badge&color=22c55e&labelColor=020617" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity%20%7C%20Pentesting-0ea5e9?style=for-the-badge&labelColor=020617" alt="Focus" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+</div>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/CodeThief831"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="CodeThief831" /></a></p><br><br>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=CodeThief831&show_icons=true&locale=en&layout=compact" alt="CodeThief831" /></p>
+<table>
+<tr>
+<td width="58%" valign="top">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=CodeThief831&show_icons=true&locale=en" alt="CodeThief831" /></p>
+## 👋 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=CodeThief831&" alt="CodeThief831" /></p>
+I am **CodeThief831**, a cybersecurity enthusiast focused on learning, building, testing, and documenting security like a professional.
+
+- 🌱 Currently learning **Ethical Hacking**, **Cyber Security**, **Google IT Support**, and **Machine Learning with Python**
+- 👯 Open to collaborate on **Cyber Security**, **Bug Bounty**, **Recon**, and **Pentesting**
+- 💬 Ask me about **Cyber Security**, **Ethical Hacking**, and **Roadmaps to Pentesting**
+- 📫 Reach me at **[royalsaithilak.t@gmail.com](mailto:royalsaithilak.t@gmail.com)**
+- ⚡ Motto: **Think like an attacker. Report like a professional. Defend like a guardian.**
+
+</td>
+<td width="42%" valign="top">
+
+<img align="right" width="100%" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW11d2w4OGJxZ3pmYjdudnBzY2N3cWFlZzRxYXg1MGtvczQ0eXZmOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RbDKaczqWovIugyJmW/giphy.gif" alt="Cyber Coding GIF" />
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 🛡️ Cybersecurity Command Center
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=700&color=38BDF8&center=true&vCenter=true&width=950&lines=%24+nmap+-sV+-sC+-Pn+target;%24+ffuf+-w+wordlist+-u+https%3A%2F%2Ftarget%2FFUZZ;%24+nuclei+-u+target+-severity+critical%2Chigh;%24+report+--impact+--evidence+--fix" alt="Terminal Animation" />
+
+</div>
+
+```mermaid
+flowchart LR
+    A[Recon] --> B[Enumeration]
+    B --> C[Vulnerability Discovery]
+    C --> D[Proof of Concept]
+    D --> E[Impact Analysis]
+    E --> F[Professional Report]
+    F --> G[Responsible Disclosure]
+```
+
+### ⚔️ Areas I Am Building Mastery In
+
+<table>
+<tr>
+<td align="center" width="25%">
+<h3>🔎 Recon</h3>
+<p>Subdomain hunting, asset discovery, URL collection, JS analysis</p>
+</td>
+<td align="center" width="25%">
+<h3>🧪 Web Pentesting</h3>
+<p>OWASP Top 10, auth flaws, access control, misconfigurations</p>
+</td>
+<td align="center" width="25%">
+<h3>📡 Network Security</h3>
+<p>Nmap, service enumeration, attack surface mapping</p>
+</td>
+<td align="center" width="25%">
+<h3>📄 Reporting</h3>
+<p>Evidence, risk rating, business impact, remediation</p>
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Arsenal
+
+<div align="center">
+
+### Languages, Platforms & Tools
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,linux,git,github,firebase,flutter,gcp,android" alt="Skills" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=gnometerminal&logoColor=white" />
+<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+<img src="https://img.shields.io/badge/Nuclei-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/FFUF-22C55E?style=for-the-badge&logo=gnometerminal&logoColor=white" />
+<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+
+</div>
+
+---
+
+## 🚀 Featured Cyber Workflow
+
+<div align="center">
+
+| Phase | What I Do | Output |
+|---|---|---|
+| 🛰️ Recon | Find assets, endpoints, parameters, JS files | Attack surface map |
+| 🧬 Enumeration | Identify tech stack, versions, exposed services | Target intelligence |
+| 💥 Testing | Validate vulnerabilities safely and ethically | Proof of concept |
+| 📊 Risk Rating | Map technical issue to real-world impact | Severity + business risk |
+| 🛠️ Fix Guidance | Explain remediation clearly | Developer-ready fixes |
+| 📢 Disclosure | Keep communication professional | Responsible reporting |
+
+</div>
+
+---
+
+## 🏆 GitHub Battlefield
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=CodeThief831&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22c55e&icon_color=38bdf8&text_color=e5e7eb" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=CodeThief831&theme=tokyonight&hide_border=true&background=020617&ring=22c55e&fire=38bdf8&currStreakLabel=22c55e" alt="GitHub Streak" />
+
+<br><br>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs?username=CodeThief831&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=22c55e&text_color=e5e7eb" alt="Top Languages" />
+
+<br><br>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=CodeThief831&bg_color=020617&color=22c55e&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+
+<br><br>
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=CodeThief831&theme=matrix&no-frame=true&no-bg=true&margin-w=10&margin-h=10" alt="GitHub Trophies" />
+
+</div>
+
+---
+
+## 🧠 Learning Roadmap
+
+<div align="center">
+
+```text
+Linux Fundamentals        ███████████████████░░   90%
+Networking                ██████████████████░░░   85%
+Web Security              ████████████████░░░░░   80%
+Bug Bounty Methodology    ███████████████░░░░░░   75%
+Python Automation         ███████████████░░░░░░   75%
+Machine Learning          ██████████░░░░░░░░░░░   50%
+Professional Reporting    ██████████████████░░░   85%
+```
+
+</div>
+
+---
+
+## 🧩 Signature Mindset
+
+<div align="center">
+
+> **Security is not about tools. It is about curiosity, discipline, proof, and responsibility.**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=900&color=FACC15&center=true&vCenter=true&width=900&lines=I+do+not+just+find+bugs.;I+turn+weakness+into+clear+security+impact.;I+write+reports+that+developers+can+actually+fix.;I+learn.+I+test.+I+document.+I+improve." alt="Mindset Animation" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/sai-thilak-t-2130a4218" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://instagram.com/saithilak__royal" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://www.hackerrank.com/royalsaithilak_t" target="_blank">
+  <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
+</a>
+<a href="https://www.hackerearth.com/@royalsaithilak.t" target="_blank">
+  <img src="https://img.shields.io/badge/HackerEarth-2C3454?style=for-the-badge&logo=hackerearth&logoColor=white" alt="HackerEarth" />
+</a>
+<a href="mailto:royalsaithilak.t@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
+
+</div>
+
+---
+
+## ☕ Support
+
+<div align="center">
+
+<a href="https://www.buymeacoffee.com/CodeThief831">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="55" width="230" alt="Buy Me A Coffee" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:22c55e,50:0ea5e9,100:020617" />
+
+### ⚡ `CodeThief831` — Building security skills one exploit, one report, one lesson at a time.
+
+</div>
